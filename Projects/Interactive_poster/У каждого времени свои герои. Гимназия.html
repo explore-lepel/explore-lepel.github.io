@@ -1,0 +1,793 @@
+<!DOCTYPE html>
+<html lang="ru" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Герасименок Василий Фёдорович — Военный врач (Лепель — Файзабад, 1981–1983)</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500;600;700&family=PT+Serif:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest" crossorigin="anonymous"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        serif: ['"PT Serif"', 'Georgia', 'serif'],
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                        mono: ['"Courier Prime"', 'monospace'],
+                        hand: ['Caveat', 'cursive']
+                    },
+                    colors: {
+                        parchment: { 50: '#FCFBF7', 100: '#F6F1E3', 200: '#EAE0C8', 300: '#D9C9A5', 400: '#C4AD7E' },
+                        graphite: { 950: '#141513', 900: '#1D1F1C', 800: '#2A2D28', 700: '#3B3F38' },
+                        khaki: { 900: '#2C3325', 800: '#3D4733', 700: '#4F5C42', 600: '#677556' },
+                        burgundy: { 900: '#4A1215', 800: '#6B1A1E', 700: '#8A2227', 600: '#A62B31' },
+                        ochre: { 600: '#B57C28', 500: '#CC8E35' }
+                    }
+                }
+            }
+        };
+    </script>
+    <style>
+        html { scroll-padding-top: 5.5rem; }
+        @media (min-width: 1280px) { html { scroll-padding-top: 4.5rem; } }
+        #mainNav::-webkit-scrollbar, .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { scrollbar-width: none; }
+        p:not(.text-center):not(.text-right):not(.font-mono) { text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
+        .album-track { scroll-snap-type: x mandatory; }
+        .album-slide { flex: 0 0 85%; scroll-snap-align: start; margin: 0; }
+        @media (min-width: 640px)  { .album-slide { flex-basis: calc(50% - 0.5rem); } }
+        @media (min-width: 1024px) { .album-slide { flex-basis: calc(33.333% - 0.667rem); } }
+        .nav-link.is-active { color: #CC8E35; background-color: #2A2D28; }
+        body {
+            background-color: #1D1F1C;
+            color: #F6F1E3;
+            background-image:
+                radial-gradient(rgba(217, 201, 165, 0.05) 1px, transparent 0),
+                linear-gradient(to bottom, rgba(20, 21, 19, 0.75), rgba(29, 31, 28, 0.95));
+            background-size: 22px 22px, 100% 100%;
+        }
+        .paper-sheet {
+            background-color: #F6F1E3;
+            color: #23201C;
+            background-image:
+                linear-gradient(90deg, rgba(181, 124, 40, 0.04) 50%, transparent 50%),
+                radial-gradient(rgba(138, 34, 39, 0.04) 1px, transparent 0);
+            background-size: 40px 40px, 18px 18px;
+            box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45), inset 0 0 40px rgba(196, 173, 126, 0.35);
+        }
+        .notebook-grid {
+            background-color: #F9F5EB;
+            background-image:
+                linear-gradient(to right, rgba(93, 118, 138, 0.16) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(93, 118, 138, 0.16) 1px, transparent 1px);
+            background-size: 20px 20px;
+        }
+        .post-stamp {
+            border: 2.5px double #8A2227;
+            color: #8A2227;
+            transform: rotate(-6deg);
+            font-family: 'Courier Prime', monospace;
+            letter-spacing: 0.06em;
+            opacity: 0.85;
+        }
+        @media print {
+            body { background: #FFFFFF !important; color: #111111 !important; }
+            .no-print { display: none !important; }
+            .paper-sheet { box-shadow: none !important; border: 1px solid #999 !important; }
+            section { break-inside: avoid; page-break-inside: avoid; }
+        }
+    </style>
+</head>
+<body class="font-sans antialiased selection:bg-burgundy-700 selection:text-parchment-50">
+
+    <!-- ШАПКА И НАВИГАЦИЯ -->
+    <header class="sticky top-0 z-40 bg-graphite-950/95 backdrop-blur-md border-b border-khaki-700/60 shadow-xl no-print">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-wrap items-center justify-between gap-x-6 gap-y-1 py-2.5">
+                <a href="#top" class="flex items-center gap-3 shrink-0">
+                    <div class="w-9 h-9 rounded-lg bg-burgundy-800 border border-parchment-300/40 flex items-center justify-center shadow-inner">
+                        <i data-lucide="stethoscope" class="w-5 h-5 text-parchment-100"></i>
+                    </div>
+                    <div>
+                        <span class="font-serif font-bold text-parchment-100 text-sm sm:text-base block leading-tight">ЛЕПЕЛЬ — ФАЙЗАБАД (1981–1983)</span>
+                        <span class="text-xs text-parchment-300/75 hidden sm:block">Архивное досье военного врача В. Ф. Герасименка</span>
+                    </div>
+                </a>
+                <nav id="mainNav" aria-label="Разделы плаката" class="relative order-last xl:order-none w-full xl:w-auto -mx-4 px-4 sm:mx-0 sm:px-0 overflow-x-auto flex items-center gap-1 text-xs font-medium text-parchment-200 whitespace-nowrap [scrollbar-width:none]">
+                    <a href="#bio-photos" class="nav-link px-3 py-2 rounded-lg hover:text-ochre-500 hover:bg-graphite-800 transition">Анкета и фото</a>
+                    <a href="#autobiography" class="nav-link px-3 py-2 rounded-lg hover:text-ochre-500 hover:bg-graphite-800 transition">Из биографии</a>
+                    <a href="#route-section" class="nav-link px-3 py-2 rounded-lg hover:text-ochre-500 hover:bg-graphite-800 transition">Путь службы</a>
+                    <a href="#calendar-section" class="nav-link px-3 py-2 rounded-lg hover:text-ochre-500 hover:bg-graphite-800 transition">Календарь разлуки</a>
+                    <a href="#telegrams-section" class="nav-link px-3 py-2 rounded-lg hover:text-ochre-500 hover:bg-graphite-800 transition">Телеграммы</a>
+                    <a href="#awards-section" class="nav-link px-3 py-2 rounded-lg hover:text-ochre-500 hover:bg-graphite-800 transition">Награды</a>
+                    <a href="#source-section" class="nav-link px-3 py-2 rounded-lg hover:text-ochre-500 hover:bg-graphite-800 transition">Ссылка и QR</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+
+    <!-- 1. ТИТУЛ -->
+    <section id="top" class="relative border-b border-khaki-700/60 bg-gradient-to-b from-graphite-950 via-khaki-900/35 to-graphite-900 pt-10 pb-10 sm:pt-14 sm:pb-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-wrap items-center justify-between gap-3 mb-6">
+                <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-burgundy-900/70 border border-burgundy-600/70 text-parchment-200 text-xs font-semibold tracking-wider uppercase">
+                    <span class="w-2 h-2 rounded-full bg-ochre-500 shrink-0"></span>
+                    <span>Краеведческий проект • Память земли Лепельской • Воины-интернационалисты</span>
+                </div>
+            </div>
+
+            <div class="max-w-4xl">
+                <h1 class="font-serif text-3xl sm:text-5xl lg:text-[52px] font-bold text-parchment-50 leading-tight mb-5">Долг, исполненный с честью: жизненный путь военного врача Герасимёнка Василия Фёдоровича</h1>
+                <p class="font-serif italic text-lg sm:text-2xl text-parchment-300 border-l-4 border-burgundy-600 pl-4">г. Лепель (Витебская область, БССР) — г. Файзабад (провинция Бадахшан, Афганистан) • 1981–1983 гг.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. АНКЕТА, ФОТОАРХИВ И БИОГРАФИЯ -->
+    <section id="bio-photos" class="py-12 sm:py-16 border-b border-khaki-700/60 bg-graphite-950/60">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+            <div class="space-y-8">
+                <div class="paper-sheet rounded-2xl p-6 sm:p-8 border-2 border-parchment-400 relative">
+
+                    <div class="flex flex-col sm:flex-row gap-6 mb-6">
+                        <div class="w-full sm:w-48 shrink-0">
+                            <div id="portraitSlot" class="relative aspect-[3/4] rounded-lg bg-parchment-200 border-2 border-stone-500/60 overflow-hidden shadow-md"></div>
+                            <p class="text-[11px] text-center text-stone-700 font-serif italic mt-2">В. Ф. Герасименок. Фото из семейного архива.</p>
+                        </div>
+
+                        <div class="flex-1 space-y-4 text-sm text-stone-800">
+                            <div class="bg-parchment-50/80 p-3.5 rounded-lg border border-parchment-300">
+                                <span class="text-xs font-mono uppercase font-bold text-burgundy-800 block mb-1">1. Дата и место рождения</span>
+                                <p class="font-serif leading-relaxed">10 января 1953 года, д. Рожно Лепельского района Витебской области Белорусской ССР.</p>
+                            </div>
+                            <div class="bg-parchment-50/80 p-3.5 rounded-lg border border-parchment-300">
+                                <span class="text-xs font-mono uppercase font-bold text-burgundy-800 block mb-1">2. Образование и медицинская подготовка</span>
+                                <p class="font-serif leading-relaxed">Окончил медицинский институт. Призван на службу военным врачом.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="space-y-4 text-sm sm:text-base text-stone-900">
+                        <div class="bg-parchment-50/80 p-4 rounded-lg border border-parchment-300">
+                            <span class="text-xs font-mono uppercase font-bold text-burgundy-800 block mb-1">3. Служба в Афганистане (1981–1983 гг., г. Файзабад)</span>
+                            <p class="font-serif leading-relaxed">В 1981–1983 годах проходил службу военным врачом в боевых частях Ограниченного контингента советских войск в Афганистане (гарнизон г. Файзабад, провинция Бадахшан). В тяжелейших условиях высокогорья и постоянной боевой обстановки оказывал первую врачебную и хирургическую помощь раненым бойцам и офицерам, боролся с инфекционными заболеваниями, спасал жизни товарищей. Дома, в Лепеле, его ждала жена Лидия.</p>
+                        </div>
+                        <div class="bg-parchment-50/80 p-4 rounded-lg border border-parchment-300">
+                            <span class="text-xs font-mono uppercase font-bold text-burgundy-800 block mb-1">4. Послевоенный трудовой путь и семья</span>
+                            <p class="font-serif leading-relaxed">После возвращения из Афганистана в 1983 году продолжил благородный труд врача на родной Лепельщине.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div>
+                    <div class="rounded-2xl bg-graphite-800 border border-khaki-600/60 p-5 sm:p-6 shadow-xl">
+                        <div class="flex items-center gap-2 mb-4 pb-3 border-b border-khaki-700/60">
+                            <i data-lucide="camera" class="w-5 h-5 text-ochre-500"></i>
+                            <h3 class="font-serif text-xl font-bold text-parchment-100">Фотографии из семейного архива с родителями и женой Лидией</h3>
+                        </div>
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4" id="familyGalleryGrid"></div>
+                    </div>
+                </div>
+            </div>
+
+            <article id="autobiography" class="mt-8 lg:mt-10 rounded-2xl bg-graphite-800/90 border border-khaki-600/60 shadow-xl overflow-hidden">
+                <div class="flex items-center gap-3 px-5 sm:px-7 py-4 border-b border-khaki-600/50 bg-burgundy-900/40">
+                    <div class="w-10 h-10 rounded-lg bg-burgundy-800/60 border border-burgundy-600/50 flex items-center justify-center shrink-0 text-parchment-200"><i data-lucide="book-open" class="w-5 h-5"></i></div>
+                    <h2 class="font-serif text-xl sm:text-2xl font-bold text-parchment-100">Из биографии</h2>
+                </div>
+                <div class="px-5 sm:px-7 py-6 lg:columns-2 lg:gap-x-10">
+                    <h3 class="font-serif text-lg font-bold text-ochre-500 mt-5 first:mt-0 mb-2 break-after-avoid">Путь в профессию и начало службы</h3>
+                    <p class="text-base text-parchment-200 leading-relaxed mb-3 break-inside-avoid">В 1976 году Василий Федорович закончил в Минский государственный медицинский институт. Проходил интернатуру в Полоцкой больнице имени В.И.Ленина. В 1979 году - главный врач Городищанской районной больницы Минского района.</p>
+                    <p class="text-base text-parchment-200 leading-relaxed mb-3 break-inside-avoid">В 1981 году призван в Вооруженные силы СССР и сразу направлен для прохождения службы в Демократическую Республику Афганистан в качестве военного врача. В то время на родине ещё мало знали о масштабах развернувшихся там боевых действий. Дома остались родители и жена Лидия с маленькой дочерью.</p>
+                    <p class="text-base text-parchment-200 leading-relaxed mb-3 break-inside-avoid">Служба в горячей точке длилась два года с 1981 по 1983 год. С первых дней Василий Фёдорович попал в боевые части, где его главной задачей стало медицинское обеспечение боевых операций и спасение раненых. Суровая фронтовая реальность быстро научила правилам выживания: глядя на боевых товарищей, он, как и солдаты с офицерами, всегда носил в нагрудном кармане один патрон на крайний случай, если противник окружит и прижмёт огнём к земле.</p>
+                    <h3 class="font-serif text-lg font-bold text-ochre-500 mt-5 first:mt-0 mb-2 break-after-avoid">Фронтовые будни</h3>
+                    <p class="text-base text-parchment-200 leading-relaxed mb-3 break-inside-avoid">Служба в Афганистане не была для него «ступенькой» ради карьерного роста, это была ежедневная борьба за жизни бойцов на передовой. Во время одной из операций десантного батальона помощь раненым оказывали всего два врача Василий Фёдорович и его коллега Евгений Богатырёв. Шел тяжёлый бой. Василий Федорович рассказывал, что когда Женя заканчивал перевязку раненого солдата и позвал напарника, сам был ранен, пуля пробила ногу. Под плотным огнём противника Василий Фёдорович мгновенно бросился к товарищу, остановил сильное кровотечение и вместе с бойцами сумел эвакуировать раненого врача до вертолёта и отправить в медицинский батальон. Благодаря слаженным действиям Василия Фёдоровича его коллега выжил.</p>
+                    <p class="text-base text-parchment-200 leading-relaxed mb-3 break-inside-avoid">Несмотря на тяжесть боёв, в памяти врача навсегда остались и редкие минуты затишья, когда удавалось лучше узнать быт и традиции местных жителей. Он с уважением отзывался о трудолюбии афганского народа, чья жизнь строилась вокруг земледелия, овцеводства и торговли. Советские врачи оказывали медицинскую помощь и местному населению, проводили разъяснительную работу.</p>
+                    <h3 class="font-serif text-lg font-bold text-ochre-500 mt-5 first:mt-0 mb-2 break-after-avoid">Возвращение к мирной жизни. Награды</h3>
+                    <p class="text-base text-parchment-200 leading-relaxed mb-3 break-inside-avoid">Выполнив свой интернациональный долг с честью, Василий Фёдорович вернулся домой. За мужество, самоотверженность и верность присяге он был удостоен ряда правительственных наград. Среди них Почётная грамота Председателя Президиума Верховного Совета СССР и орден «За службу Родине», медаль «Воину - интернационалисту от благодарного афганского народа».</p>
+                    <p class="text-base text-parchment-200 leading-relaxed mb-3 break-inside-avoid">С 1983 по 1986 годы Василий Федорович работает начальником терапевтического отделения военного городка в Печах. С 1987 он возглавил терапевтическое отделение Лепельского военного госпиталя, а с 1995 по 1998 был начальником госпиталя. В 1998 году уволен по болезни.</p>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- 2. МАРШРУТ -->
+    <section id="route-section" class="py-12 sm:py-16 border-b border-khaki-700/60 bg-graphite-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-8 gap-3">
+                <div>
+                    <span class="text-xs uppercase tracking-widest text-ochre-500 font-bold block mb-1">География судьбы и службы</span>
+                    <h2 class="font-serif text-2xl sm:text-4xl font-bold text-parchment-100">Путь из Лепеля в Файзабад</h2>
+                </div>
+                <p class="text-xs sm:text-sm text-parchment-300/80">Нажмите на этап маршрута на схеме или кнопках, чтобы открыть историческую справку.</p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-7 items-stretch">
+                <div class="lg:col-span-6 rounded-2xl bg-graphite-800 border border-khaki-600/60 p-5 shadow-xl flex flex-col justify-between">
+                    <div class="relative w-full aspect-[16/10] bg-graphite-950 rounded-xl border border-khaki-700/60 overflow-hidden mb-4">
+                        <svg viewBox="0 0 600 360" class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+                            <g stroke="#2A2D28" stroke-width="1">
+                                <line x1="0" y1="90" x2="600" y2="90"/><line x1="0" y1="180" x2="600" y2="180"/><line x1="0" y1="270" x2="600" y2="270"/>
+                                <line x1="150" y1="0" x2="150" y2="360"/><line x1="300" y1="0" x2="300" y2="360"/><line x1="450" y1="0" x2="450" y2="360"/>
+                            </g>
+                            <path d="M 45,55 L 130,40 L 180,75 L 160,140 L 85,150 L 40,105 Z" fill="#2C3325" stroke="#677556" stroke-width="2"/>
+                            <text x="110" y="168" fill="#C4AD7E" font-size="11" font-family="PT Serif, serif" text-anchor="middle">БССР • ВИТЕБСКАЯ ОБЛ.</text>
+                            <path d="M 350,200 L 430,175 L 535,165 L 565,215 L 510,295 L 385,300 L 340,250 Z" fill="#262220" stroke="#8A2227" stroke-width="2"/>
+                            <polyline points="410,235 430,210 450,235 470,205 490,235 510,212 530,235" fill="none" stroke="#CC8E35" stroke-width="1.5" opacity="0.75"/>
+                            <text x="455" y="318" fill="#D9C9A5" font-size="11" font-family="PT Serif, serif" text-anchor="middle">АФГАНИСТАН • БАДАХШАН</text>
+                            <path d="M 115,92 Q 280,105 465,235" fill="none" stroke="#CC8E35" stroke-width="2.2" stroke-dasharray="6 4"/>
+                            <path d="M 465,245 Q 275,235 122,106" fill="none" stroke="#8A2227" stroke-width="2" stroke-dasharray="4 4"/>
+                            <text x="295" y="142" fill="#CC8E35" font-size="10" font-family="Courier Prime, monospace" transform="rotate(20, 295, 142)">1981 г. • Направление службы</text>
+                            <text x="275" y="228" fill="#D9C9A5" font-size="10" font-family="Courier Prime, monospace" transform="rotate(19, 275, 228)">1983 г. • Возвращение домой</text>
+                        </svg>
+
+                        <button onclick="selectRoutePoint(0)" style="left: 19%; top: 25%;" class="absolute -translate-x-1/2 -translate-y-1/2 group focus:outline-none">
+                            <span class="flex items-center justify-center w-7 h-7 rounded-full bg-khaki-600 border-2 border-parchment-100 text-white font-bold text-xs shadow-lg group-hover:scale-110 transition">1</span>
+                            <span class="block mt-1 px-2 py-0.5 rounded bg-graphite-950/90 text-[11px] font-semibold text-parchment-100 border border-khaki-600 whitespace-nowrap">г. Лепель (1981)</span>
+                        </button>
+                        <button onclick="selectRoutePoint(1)" style="left: 78%; top: 66%;" class="absolute -translate-x-1/2 -translate-y-1/2 group focus:outline-none">
+                            <span class="flex items-center justify-center w-8 h-8 rounded-full bg-burgundy-700 border-2 border-parchment-100 text-white font-bold text-xs shadow-lg ring-4 ring-burgundy-600/40 group-hover:scale-110 transition">2</span>
+                            <span class="block mt-1 px-2 py-0.5 rounded bg-burgundy-900/95 text-[11px] font-semibold text-parchment-50 border border-burgundy-500 whitespace-nowrap">г. Файзабад (1981–1983)</span>
+                        </button>
+                        <button onclick="selectRoutePoint(2)" style="left: 22%; top: 43%;" class="absolute -translate-x-1/2 -translate-y-1/2 group focus:outline-none">
+                            <span class="flex items-center justify-center w-7 h-7 rounded-full bg-ochre-600 border-2 border-parchment-100 text-graphite-950 font-bold text-xs shadow-lg group-hover:scale-110 transition">3</span>
+                            <span class="block mt-1 px-2 py-0.5 rounded bg-graphite-950/90 text-[11px] font-semibold text-parchment-200 border border-ochre-600 whitespace-nowrap">Возвращение в Лепель</span>
+                        </button>
+                    </div>
+
+                    <div class="grid grid-cols-3 gap-2">
+                        <button onclick="selectRoutePoint(0)" class="route-tab-btn">1. Лепель (Проводы)</button>
+                        <button onclick="selectRoutePoint(1)" class="route-tab-btn">2. Файзабад (Служба)</button>
+                        <button onclick="selectRoutePoint(2)" class="route-tab-btn">3. Лепель (Память)</button>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-6 paper-sheet rounded-2xl p-6 sm:p-8 border-2 border-parchment-400 flex flex-col justify-between">
+                    <div id="routePointContent"></div>
+                    <div class="mt-6 pt-4 border-t border-parchment-400/70 flex items-center justify-between text-xs font-mono text-stone-600">
+                        <span>МАРШРУТНЫЙ ЛИСТ ВОЕНВРАЧА</span>
+                        <span>БССР • ДРА</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Карусель: солдатский альбом -->
+            <div id="album" class="mt-12 sm:mt-14">
+                <div class="flex flex-wrap items-end justify-between gap-4 mb-5">
+                    <div>
+                        <span class="text-xs uppercase tracking-widest text-ochre-500 font-bold block mb-1">Из личного архива</span>
+                        <h3 class="font-serif text-xl sm:text-3xl font-bold text-parchment-100">Фотографии из солдатского альбома</h3>
+                    </div>
+                    <div class="flex items-center gap-3 no-print">
+                        <span id="albumCounter" class="font-mono text-xs text-parchment-300/80"></span>
+                        <button id="albumPrev" type="button" onclick="albumScroll(-1)" aria-label="Назад" class="w-10 h-10 rounded-lg bg-graphite-800 hover:bg-burgundy-700 border border-khaki-700 text-parchment-100 flex items-center justify-center transition">
+                            <i data-lucide="chevron-left" class="w-5 h-5"></i>
+                        </button>
+                        <button id="albumNext" type="button" onclick="albumScroll(1)" aria-label="Вперёд" class="w-10 h-10 rounded-lg bg-graphite-800 hover:bg-burgundy-700 border border-khaki-700 text-parchment-100 flex items-center justify-center transition">
+                            <i data-lucide="chevron-right" class="w-5 h-5"></i>
+                        </button>
+                    </div>
+                </div>
+                <div id="albumTrack" tabindex="0" aria-label="Фотографии из солдатского альбома" class="album-track no-scrollbar flex gap-4 overflow-x-auto scroll-smooth pb-1 focus:outline-none"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. КАЛЕНДАРЬ РАЗЛУКИ -->
+    <section id="calendar-section" class="py-12 sm:py-16 border-b border-khaki-700/60 bg-graphite-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col lg:flex-row lg:items-end justify-between mb-8 gap-4">
+                <div>
+                    <span class="text-xs uppercase tracking-widest text-burgundy-500 font-bold block mb-1">Уникальная семейная реликвия</span>
+                    <h2 class="font-serif text-2xl sm:text-4xl font-bold text-parchment-100">Рукописный «Календарь разлуки» с женой Лидией (1981–1983)</h2>
+                </div>
+                <p class="text-sm text-parchment-200/85 max-w-xl border-l-2 border-ochre-500 pl-3">Находясь вдали от дома в горном Файзабаде, Василий Фёдорович сам начертил календарь и каждый вечер зачёркивал чёрным крестиком ещё один прожитый день разлуки с любимой женой Лидией.</p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+                <div class="lg:col-span-7 notebook-grid rounded-2xl p-5 sm:p-7 border-2 border-parchment-400 text-stone-900 shadow-2xl relative">
+                    <div class="flex flex-wrap items-center justify-between gap-3 pb-4 mb-5 border-b-2 border-stone-400/60">
+                        <span class="font-hand text-2xl sm:text-3xl font-bold text-stone-900">Дни до встречи с Лидией:</span>
+                        <div class="flex flex-wrap items-center gap-2 no-print">
+                            <select id="calYearSelect" onchange="renderCalendar()" class="px-3 py-1.5 rounded-lg bg-parchment-100 border border-stone-500 font-mono text-xs font-bold text-stone-900">
+                                <option value="1981">1981 год</option>
+                                <option value="1982" selected>1982 год</option>
+                                <option value="1983">1983 год</option>
+                            </select>
+                            <select id="calMonthSelect" onchange="renderCalendar()" class="px-3 py-1.5 rounded-lg bg-parchment-100 border border-stone-500 font-mono text-xs font-bold text-stone-900">
+                                <option value="0">Январь</option><option value="1">Февраль</option><option value="2">Март</option>
+                                <option value="3">Апрель</option><option value="4" selected>Май</option><option value="5">Июнь</option>
+                                <option value="6">Июль</option><option value="7">Август</option><option value="8">Сентябрь</option>
+                                <option value="9">Октябрь</option><option value="10">Ноябрь</option><option value="11">Декабрь</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="flex items-center justify-between mb-3">
+                        <div id="calMonthTitle" class="font-hand text-2xl font-bold text-burgundy-800"></div>
+                        <div class="text-xs font-mono text-stone-700 bg-parchment-200/90 px-2.5 py-1 rounded border border-stone-400">
+                            Зачёркнуто дней: <strong id="crossedCountDisplay"></strong>
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-7 gap-1.5 text-center font-mono text-xs font-bold text-stone-600 mb-1.5">
+                        <div>ПН</div><div>ВТ</div><div>СР</div><div>ЧТ</div><div>ПТ</div><div class="text-burgundy-700">СБ</div><div class="text-burgundy-700">ВС</div>
+                    </div>
+                    <div id="calendarDaysGrid" class="grid grid-cols-7 gap-1.5 sm:gap-2 mb-5"></div>
+
+                    <div class="bg-parchment-100/95 rounded-xl p-4 border border-stone-400/80">
+                        <span class="text-xs font-mono font-bold text-stone-800 block" id="selectedDayLabel"></span>
+                        <p id="selectedDayNote" class="font-hand text-xl text-burgundy-800 mt-1 empty:hidden"></p>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-5">
+                    <div class="rounded-2xl bg-graphite-800 border border-ochre-600/50 p-5 sm:p-6 shadow-xl">
+                        <h3 class="font-serif text-lg font-bold text-parchment-100 flex items-center gap-2 mb-3">
+                            <i data-lucide="file-image" class="w-5 h-5 text-ochre-500"></i>
+                            <span>Подлинник из семейного архива</span>
+                        </h3>
+                        <div class="grid grid-cols-2 gap-3 mb-3">
+                            <div id="calendarImg0" class="relative col-span-2 aspect-[4/3] rounded-xl bg-graphite-950 border-2 border-dashed border-parchment-300/40 overflow-hidden"></div>
+                            <div id="calendarImg1" class="relative aspect-[4/3] rounded-xl bg-graphite-950 border-2 border-dashed border-parchment-300/40 overflow-hidden"></div>
+                            <div id="calendarImg2" class="relative aspect-[4/3] rounded-xl bg-graphite-950 border-2 border-dashed border-parchment-300/40 overflow-hidden"></div>
+                        </div>
+                        <p class="text-xs sm:text-sm text-parchment-200/85 leading-relaxed font-serif italic">«Каждый чёрный крестик на этом листке — прожитый день вдали от дома и шаг навстречу возвращению к жене Лидии».</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. ТЕЛЕГРАММЫ -->
+    <section id="telegrams-section" class="py-12 sm:py-16 border-b border-khaki-700/60 bg-graphite-950/70">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-8 gap-4">
+                <div>
+                    <span class="text-xs uppercase tracking-widest text-ochre-500 font-bold block mb-1">Полевая почта и телеграф</span>
+                    <h2 class="font-serif text-2xl sm:text-4xl font-bold text-parchment-100">Телеграмма с места службы (Файзабад — Лепель)</h2>
+                </div>
+                <p class="text-xs sm:text-sm text-parchment-300/80 max-w-md">Текст телеграммы и снимок подлинного бланка.</p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+                <div class="lg:col-span-7 paper-sheet rounded-xl p-6 sm:p-8 border-2 border-stone-500 relative overflow-hidden">
+                    <div class="flex flex-wrap items-center justify-between gap-3 border-b-2 border-stone-800 pb-3 mb-4">
+                        <div>
+                            <span class="text-[10px] font-mono uppercase tracking-widest text-stone-600 block">Министерство связи СССР</span>
+                            <span class="font-mono text-2xl sm:text-3xl font-bold tracking-[0.2em] text-stone-900">ТЕЛЕГРАММА</span>
+                        </div>
+                        <div class="post-stamp px-3 py-1.5 text-center">
+                            <span class="block text-[10px] font-bold">ПОЛЕВАЯ ПОЧТА</span>
+                            <span id="tgStampCity" class="block text-xs font-bold"></span>
+                        </div>
+                    </div>
+                    <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 bg-parchment-200/80 border border-stone-400 p-2.5 rounded text-xs font-mono text-stone-800 mb-5">
+                        <div><span class="text-stone-500 block text-[10px]">ОТКУДА:</span><strong id="tgFromDisplay"></strong></div>
+                        <div><span class="text-stone-500 block text-[10px]">КУДА:</span><strong id="tgToDisplay"></strong></div>
+                        <div><span class="text-stone-500 block text-[10px]">ДАТА:</span><strong id="tgDateDisplay"></strong></div>
+                        <div><span class="text-stone-500 block text-[10px]">КОМУ:</span><strong id="tgRecipientDisplay"></strong></div>
+                    </div>
+                    <div class="bg-[#EFE9D5] border-y-2 border-dashed border-stone-500 p-4 sm:p-5 mb-4 shadow-inner">
+                        <p id="tgTextDisplay" class="font-mono text-sm sm:text-base uppercase tracking-wider text-stone-900 leading-relaxed"></p>
+                    </div>
+                    <div class="text-xs sm:text-sm text-stone-700 font-serif italic flex items-start gap-2">
+                        <i data-lucide="info" class="w-4 h-4 text-burgundy-700 shrink-0 mt-0.5"></i>
+                        <span id="tgNoteDisplay"></span>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-5">
+                    <div class="rounded-2xl bg-graphite-800 border border-khaki-600/60 p-5 shadow-xl">
+                        <h3 class="font-serif text-base font-bold text-parchment-100 mb-3 flex items-center gap-2">
+                            <i data-lucide="file-text" class="w-4 h-4 text-ochre-500"></i>
+                            <span>Скан / фото телеграфного бланка</span>
+                        </h3>
+                        <div id="tgScanSlot" class="relative aspect-[16/10] rounded-xl bg-graphite-950 border border-khaki-700 overflow-hidden"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. НАГРАДЫ -->
+    <section id="awards-section" class="py-12 sm:py-16 bg-gradient-to-b from-graphite-900 to-graphite-950">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="mb-8">
+                <span class="text-xs uppercase tracking-widest text-ochre-500 font-bold block mb-1">Признание подвига и врачебного долга</span>
+                <h2 class="font-serif text-2xl sm:text-4xl font-bold text-parchment-100">Боевые и государственные награды</h2>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5" id="awardsGrid"></div>
+        </div>
+    </section>
+
+    <!-- 7. ССЫЛКА НА БИБЛИОТЕКУ И QR-КОД -->
+    <section id="source-section" class="pb-12 sm:pb-16 bg-graphite-950">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="rounded-2xl bg-graphite-800/90 border border-ochre-600/40 shadow-xl overflow-hidden">
+                <div class="grid grid-cols-1 md:grid-cols-12 items-center">
+                    <div class="md:col-span-8 p-6 sm:p-8">
+                        <span class="text-xs uppercase tracking-widest text-ochre-500 font-bold block mb-1">Читайте также</span>
+                        <h2 class="font-serif text-2xl sm:text-3xl font-bold text-parchment-100 mb-3">Страница Василия Фёдоровича Герасимёнка в электронной библиотеке</h2>
+                        <p class="text-sm sm:text-base text-parchment-200/85 leading-relaxed mb-5">Раздел «Участники войны в ДРА»: материал о военном враче Василии Фёдоровиче Герасименке на сайте afgan.vlib.by. Откройте страницу по ссылке или наведите камеру телефона на QR-код.</p>
+                        <a href="https://afgan.vlib.by/index.php/mtree-lib/uchastniki-vojny-v-dra/gerasimenok-vasilij-fedorovich" target="_blank" rel="noopener noreferrer" class="group inline-flex items-center gap-3 px-4 py-3 rounded-xl bg-burgundy-700 hover:bg-burgundy-600 border border-burgundy-500 text-parchment-50 font-semibold text-sm transition shadow">
+                            <i data-lucide="external-link" class="w-5 h-5 shrink-0"></i>
+                            <span>Открыть страницу на afgan.vlib.by</span>
+                            <i data-lucide="arrow-right" class="w-4 h-4 shrink-0 transition group-hover:translate-x-1"></i>
+                        </a>
+                        <p class="mt-4 font-mono text-[11px] sm:text-xs text-parchment-300/70 break-all">https://afgan.vlib.by/index.php/mtree-lib/uchastniki-vojny-v-dra/gerasimenok-vasilij-fedorovich</p>
+                    </div>
+                    <div class="md:col-span-4 p-6 sm:p-8 md:border-l border-t md:border-t-0 border-khaki-700/60 bg-graphite-900/60 flex flex-col items-center">
+                        <a href="https://afgan.vlib.by/index.php/mtree-lib/uchastniki-vojny-v-dra/gerasimenok-vasilij-fedorovich" target="_blank" rel="noopener noreferrer" class="block w-44 sm:w-48 p-2 rounded-xl bg-white shadow-lg" aria-label="QR-код со ссылкой на страницу">
+                            <svg class="w-full h-auto block rounded-lg" xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 49 49" shape-rendering="crispEdges" role="img" aria-label="QR-код: страница В. Ф. Герасименка в электронной библиотеке"><rect x="-4" y="-4" width="49" height="49" fill="#fff"/><path fill="#141513" d="M0 0h7v1h-7zM9 0h1v1h-1zM14 0h4v1h-4zM19 0h3v1h-3zM23 0h1v1h-1zM26 0h1v1h-1zM28 0h2v1h-2zM31 0h2v1h-2zM34 0h7v1h-7zM0 1h1v1h-1zM6 1h1v1h-1zM11 1h1v1h-1zM14 1h1v1h-1zM17 1h1v1h-1zM20 1h2v1h-2zM25 1h1v1h-1zM27 1h3v1h-3zM34 1h1v1h-1zM40 1h1v1h-1zM0 2h1v1h-1zM2 2h3v1h-3zM6 2h1v1h-1zM8 2h2v1h-2zM13 2h1v1h-1zM16 2h3v1h-3zM20 2h3v1h-3zM26 2h3v1h-3zM32 2h1v1h-1zM34 2h1v1h-1zM36 2h3v1h-3zM40 2h1v1h-1zM0 3h1v1h-1zM2 3h3v1h-3zM6 3h1v1h-1zM8 3h1v1h-1zM10 3h4v1h-4zM15 3h2v1h-2zM19 3h1v1h-1zM21 3h1v1h-1zM23 3h5v1h-5zM29 3h1v1h-1zM34 3h1v1h-1zM36 3h3v1h-3zM40 3h1v1h-1zM0 4h1v1h-1zM2 4h3v1h-3zM6 4h1v1h-1zM8 4h1v1h-1zM11 4h3v1h-3zM15 4h1v1h-1zM17 4h4v1h-4zM22 4h2v1h-2zM25 4h1v1h-1zM28 4h1v1h-1zM31 4h2v1h-2zM34 4h1v1h-1zM36 4h3v1h-3zM40 4h1v1h-1zM0 5h1v1h-1zM6 5h1v1h-1zM8 5h1v1h-1zM12 5h1v1h-1zM17 5h1v1h-1zM20 5h1v1h-1zM22 5h1v1h-1zM24 5h5v1h-5zM30 5h1v1h-1zM34 5h1v1h-1zM40 5h1v1h-1zM0 6h7v1h-7zM8 6h1v1h-1zM10 6h1v1h-1zM12 6h1v1h-1zM14 6h1v1h-1zM16 6h1v1h-1zM18 6h1v1h-1zM20 6h1v1h-1zM22 6h1v1h-1zM24 6h1v1h-1zM26 6h1v1h-1zM28 6h1v1h-1zM30 6h1v1h-1zM32 6h1v1h-1zM34 6h7v1h-7zM8 7h1v1h-1zM10 7h2v1h-2zM15 7h2v1h-2zM18 7h1v1h-1zM21 7h1v1h-1zM24 7h1v1h-1zM27 7h1v1h-1zM31 7h1v1h-1zM0 8h1v1h-1zM2 8h5v1h-5zM9 8h1v1h-1zM11 8h2v1h-2zM14 8h2v1h-2zM17 8h1v1h-1zM19 8h1v1h-1zM22 8h5v1h-5zM29 8h1v1h-1zM34 8h5v1h-5zM0 9h5v1h-5zM8 9h6v1h-6zM17 9h5v1h-5zM23 9h2v1h-2zM26 9h1v1h-1zM30 9h5v1h-5zM36 9h1v1h-1zM38 9h3v1h-3zM0 10h1v1h-1zM2 10h2v1h-2zM6 10h3v1h-3zM10 10h9v1h-9zM20 10h2v1h-2zM24 10h2v1h-2zM27 10h1v1h-1zM32 10h1v1h-1zM34 10h3v1h-3zM1 11h2v1h-2zM5 11h1v1h-1zM7 11h3v1h-3zM13 11h2v1h-2zM21 11h4v1h-4zM28 11h1v1h-1zM31 11h2v1h-2zM37 11h1v1h-1zM0 12h1v1h-1zM2 12h1v1h-1zM5 12h2v1h-2zM9 12h3v1h-3zM16 12h2v1h-2zM19 12h2v1h-2zM22 12h1v1h-1zM24 12h2v1h-2zM29 12h1v1h-1zM31 12h1v1h-1zM37 12h4v1h-4zM0 13h1v1h-1zM3 13h2v1h-2zM8 13h2v1h-2zM14 13h3v1h-3zM18 13h1v1h-1zM21 13h2v1h-2zM28 13h1v1h-1zM30 13h5v1h-5zM36 13h5v1h-5zM1 14h3v1h-3zM6 14h1v1h-1zM8 14h1v1h-1zM12 14h6v1h-6zM20 14h6v1h-6zM27 14h4v1h-4zM33 14h1v1h-1zM36 14h1v1h-1zM38 14h1v1h-1zM2 15h1v1h-1zM4 15h1v1h-1zM7 15h2v1h-2zM10 15h1v1h-1zM12 15h3v1h-3zM16 15h1v1h-1zM18 15h1v1h-1zM21 15h3v1h-3zM27 15h1v1h-1zM30 15h1v1h-1zM32 15h1v1h-1zM34 15h1v1h-1zM36 15h2v1h-2zM39 15h2v1h-2zM2 16h1v1h-1zM6 16h4v1h-4zM11 16h3v1h-3zM15 16h1v1h-1zM17 16h1v1h-1zM22 16h5v1h-5zM29 16h1v1h-1zM33 16h1v1h-1zM35 16h1v1h-1zM37 16h2v1h-2zM1 17h2v1h-2zM4 17h1v1h-1zM7 17h4v1h-4zM13 17h2v1h-2zM16 17h1v1h-1zM18 17h2v1h-2zM23 17h1v1h-1zM25 17h1v1h-1zM28 17h1v1h-1zM30 17h3v1h-3zM34 17h7v1h-7zM2 18h2v1h-2zM5 18h3v1h-3zM9 18h1v1h-1zM12 18h1v1h-1zM16 18h1v1h-1zM18 18h1v1h-1zM20 18h1v1h-1zM22 18h1v1h-1zM27 18h4v1h-4zM32 18h1v1h-1zM34 18h1v1h-1zM36 18h4v1h-4zM1 19h1v1h-1zM7 19h1v1h-1zM9 19h1v1h-1zM11 19h1v1h-1zM14 19h1v1h-1zM19 19h1v1h-1zM24 19h1v1h-1zM28 19h1v1h-1zM30 19h1v1h-1zM32 19h1v1h-1zM34 19h1v1h-1zM36 19h2v1h-2zM39 19h1v1h-1zM1 20h4v1h-4zM6 20h4v1h-4zM11 20h2v1h-2zM14 20h3v1h-3zM18 20h2v1h-2zM21 20h4v1h-4zM27 20h1v1h-1zM29 20h1v1h-1zM31 20h2v1h-2zM38 20h3v1h-3zM0 21h2v1h-2zM4 21h2v1h-2zM7 21h2v1h-2zM10 21h2v1h-2zM14 21h2v1h-2zM19 21h3v1h-3zM23 21h1v1h-1zM28 21h1v1h-1zM30 21h5v1h-5zM36 21h5v1h-5zM0 22h1v1h-1zM2 22h1v1h-1zM4 22h3v1h-3zM9 22h6v1h-6zM16 22h1v1h-1zM25 22h3v1h-3zM29 22h1v1h-1zM34 22h1v1h-1zM0 23h6v1h-6zM12 23h2v1h-2zM15 23h1v1h-1zM18 23h4v1h-4zM23 23h2v1h-2zM27 23h2v1h-2zM30 23h1v1h-1zM32 23h1v1h-1zM37 23h1v1h-1zM40 23h1v1h-1zM1 24h6v1h-6zM8 24h1v1h-1zM11 24h4v1h-4zM17 24h1v1h-1zM19 24h1v1h-1zM22 24h1v1h-1zM24 24h3v1h-3zM29 24h1v1h-1zM35 24h1v1h-1zM38 24h1v1h-1zM40 24h1v1h-1zM0 25h6v1h-6zM7 25h1v1h-1zM13 25h1v1h-1zM17 25h7v1h-7zM25 25h1v1h-1zM28 25h1v1h-1zM30 25h2v1h-2zM34 25h4v1h-4zM39 25h2v1h-2zM6 26h1v1h-1zM8 26h7v1h-7zM18 26h1v1h-1zM20 26h1v1h-1zM25 26h4v1h-4zM32 26h1v1h-1zM0 27h2v1h-2zM4 27h1v1h-1zM8 27h1v1h-1zM11 27h3v1h-3zM15 27h1v1h-1zM19 27h4v1h-4zM24 27h1v1h-1zM26 27h2v1h-2zM31 27h5v1h-5zM37 27h1v1h-1zM40 27h1v1h-1zM0 28h3v1h-3zM4 28h1v1h-1zM6 28h3v1h-3zM13 28h1v1h-1zM15 28h1v1h-1zM17 28h3v1h-3zM22 28h2v1h-2zM25 28h3v1h-3zM29 28h3v1h-3zM35 28h1v1h-1zM37 28h3v1h-3zM0 29h3v1h-3zM5 29h1v1h-1zM8 29h2v1h-2zM11 29h1v1h-1zM13 29h2v1h-2zM16 29h1v1h-1zM18 29h1v1h-1zM20 29h1v1h-1zM22 29h1v1h-1zM24 29h1v1h-1zM26 29h1v1h-1zM28 29h1v1h-1zM30 29h7v1h-7zM40 29h1v1h-1zM0 30h1v1h-1zM2 30h2v1h-2zM6 30h2v1h-2zM10 30h2v1h-2zM15 30h1v1h-1zM18 30h2v1h-2zM22 30h1v1h-1zM27 30h1v1h-1zM30 30h1v1h-1zM32 30h3v1h-3zM36 30h1v1h-1zM0 31h1v1h-1zM4 31h1v1h-1zM7 31h2v1h-2zM16 31h1v1h-1zM19 31h3v1h-3zM24 31h1v1h-1zM26 31h1v1h-1zM28 31h1v1h-1zM32 31h3v1h-3zM37 31h1v1h-1zM0 32h1v1h-1zM3 32h2v1h-2zM6 32h1v1h-1zM8 32h2v1h-2zM11 32h4v1h-4zM16 32h2v1h-2zM19 32h1v1h-1zM22 32h1v1h-1zM24 32h4v1h-4zM29 32h2v1h-2zM32 32h5v1h-5zM38 32h1v1h-1zM40 32h1v1h-1zM8 33h2v1h-2zM17 33h1v1h-1zM19 33h3v1h-3zM23 33h1v1h-1zM25 33h2v1h-2zM28 33h3v1h-3zM32 33h1v1h-1zM36 33h1v1h-1zM38 33h1v1h-1zM40 33h1v1h-1zM0 34h7v1h-7zM10 34h3v1h-3zM14 34h4v1h-4zM20 34h2v1h-2zM25 34h5v1h-5zM31 34h2v1h-2zM34 34h1v1h-1zM36 34h1v1h-1zM38 34h1v1h-1zM0 35h1v1h-1zM6 35h1v1h-1zM8 35h1v1h-1zM10 35h1v1h-1zM17 35h9v1h-9zM28 35h1v1h-1zM32 35h1v1h-1zM36 35h2v1h-2zM0 36h1v1h-1zM2 36h3v1h-3zM6 36h1v1h-1zM8 36h1v1h-1zM10 36h2v1h-2zM14 36h2v1h-2zM19 36h1v1h-1zM21 36h1v1h-1zM24 36h1v1h-1zM26 36h1v1h-1zM29 36h1v1h-1zM32 36h5v1h-5zM38 36h1v1h-1zM0 37h1v1h-1zM2 37h3v1h-3zM6 37h1v1h-1zM8 37h2v1h-2zM11 37h4v1h-4zM17 37h4v1h-4zM22 37h2v1h-2zM25 37h1v1h-1zM28 37h1v1h-1zM32 37h2v1h-2zM35 37h1v1h-1zM38 37h1v1h-1zM0 38h1v1h-1zM2 38h3v1h-3zM6 38h1v1h-1zM8 38h1v1h-1zM10 38h1v1h-1zM15 38h1v1h-1zM18 38h1v1h-1zM21 38h1v1h-1zM26 38h4v1h-4zM31 38h1v1h-1zM33 38h5v1h-5zM0 39h1v1h-1zM6 39h1v1h-1zM10 39h1v1h-1zM14 39h1v1h-1zM16 39h1v1h-1zM20 39h3v1h-3zM27 39h2v1h-2zM31 39h2v1h-2zM34 39h1v1h-1zM36 39h2v1h-2zM39 39h1v1h-1zM0 40h7v1h-7zM8 40h1v1h-1zM10 40h3v1h-3zM16 40h1v1h-1zM24 40h3v1h-3zM29 40h1v1h-1zM31 40h1v1h-1zM35 40h2v1h-2zM38 40h1v1h-1z"/></svg>
+                        </a>
+                        <span class="mt-3 text-xs text-parchment-300/80 text-center">Наведите камеру телефона,<br>чтобы открыть страницу</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-graphite-950 border-t border-khaki-700/50 py-8 text-xs text-parchment-300/70">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+            <p>Интерактивный краеведческий плакат • г. Лепель, Витебская область • Память о воинах-интернационалистах</p>
+            <p>Посвящается военному врачу Василию Фёдоровичу Герасименку и его семье</p>
+        </div>
+    </footer>
+
+    <!-- Просмотр фото в полный размер -->
+    <div id="photoLightbox" onclick="closeLightbox()" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/90 backdrop-blur-sm">
+        <div class="max-w-4xl w-full bg-graphite-900 border border-parchment-300/30 rounded-2xl overflow-hidden shadow-2xl" onclick="event.stopPropagation()">
+            <div class="flex items-center justify-between px-5 py-3 border-b border-khaki-700">
+                <h4 id="lightboxTitle" class="font-serif font-bold text-parchment-100 text-sm sm:text-base"></h4>
+                <button onclick="closeLightbox()" aria-label="Закрыть" class="p-1.5 rounded-lg bg-graphite-800 hover:bg-burgundy-700 text-parchment-200">
+                    <i data-lucide="x" class="w-5 h-5"></i>
+                </button>
+            </div>
+            <div class="p-4 flex justify-center bg-black">
+                <img id="lightboxImg" src="" alt="" class="max-h-[75vh] w-auto object-contain rounded">
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // =====================================================================
+        //  КАРТИНКИ — ВПИШИТЕ СЮДА ПУТИ К ФАЙЛАМ
+        //  Путь можно писать относительно этого файла ('images/foto.jpg')
+        //  или полный ('C:/Users/Вася/Фото/foto.jpg'). Пустая строка '' —
+        //  картинки нет, будет показана заглушка. Если файла по указанному
+        //  пути нет, тоже будет заглушка.
+        // =====================================================================
+        const IMAGES = {
+            portrait:  'images/portrait.png',      // портрет В. Ф. Герасименка
+            calendar: [                            // 3 фото рукописного календаря
+                'images/calendar-1.jpg',
+                'images/calendar-2.jpg',
+                'images/calendar-3.jpg'
+            ],
+            gallery: [                             // 3 горизонтальных фото из семейного архива
+                'images/gallery-1.jpg',
+                'images/gallery-2.jpg',
+                'images/gallery-3.jpg'
+            ],
+            album: [                               // 14 фото солдатского альбома (карусель)
+                'images/album-01.jpg', 'images/album-02.jpg', 'images/album-03.jpg', 'images/album-04.jpg',
+                'images/album-05.jpg', 'images/album-06.jpg', 'images/album-07.jpg', 'images/album-08.jpg',
+                'images/album-09.jpg', 'images/album-10.jpg', 'images/album-11.jpg', 'images/album-12.jpg',
+                'images/album-13.jpg', 'images/album-14.jpg'
+            ],
+            telegram: 'images/telegram-1.jpg'      // скан телеграммы
+        };
+
+        // =====================================================================
+        //  ДАННЫЕ ПЛАКАТА
+        // =====================================================================
+        const ROUTE = [
+            {
+                badge: 'Этап I • 1981 год • Белорусская ССР',
+                title: 'г. Лепель, Витебская область: дом, семья, проводы',
+                subtitle: 'Отправка к месту исполнения интернационального долга',
+                text: 'В 1981 году военный врач Василий Фёдорович Герасименок отправляется в далёкую командировку в Афганистан. Дома остаётся любимая жена Лидия, родные и коллеги. С собой он увозит память о родном крае и обещает считать каждый день до возвращения.',
+                fact: 'Тысячи врачей и медицинских работников из БССР спасали жизни солдат и мирных жителей в госпиталях и боевых частях Афганистана.'
+            },
+            {
+                badge: 'Этап II • 1981–1983 гг. • Провинция Бадахшан, ДРА',
+                title: 'г. Файзабад: военный врач в боевых частях ОКСВА',
+                subtitle: 'Горный гарнизон в долине реки Кокча',
+                text: 'Файзабад — административный центр высокогорной провинции Бадахшан на северо-востоке Афганистана, окружённый суровыми хребтами Гиндукуша и Памира. В 1981–1983 годах здесь дислоцировался 860-й отдельный мотострелковый полк и подразделения обеспечения. В условиях разреженного горного воздуха, перепадов температур и сложной эпидемиологической обстановки военврач В. Ф. Герасименок ежедневно боролся за жизнь и здоровье бойцов.',
+                fact: 'Гарнизон Файзабада находился в глубокой горной котловине и долгое время снабжался преимущественно по воздуху и через труднейшие горные перевалы.'
+            },
+            {
+                badge: 'Этап III • 1983 год и память поколений',
+                title: 'Возвращение в Лепель и сохранение семейных реликвий',
+                subtitle: 'Встреча с женой Лидией и продолжение врачебного дела',
+                text: 'В 1983 году, с честью выполнив врачебный и воинский долг, Василий Фёдорович вернулся в родную Беларусию. В семейном архиве бережно сохранились фотографии тех лет, телеграммы из Файзабада, боевые награды и тот самый рукописный календарь с чёрными крестиками — свидетельство верности, любви и стойкости.',
+                fact: 'Семейный архив В. Ф. Герасименка является живым историческим источником для краеведческого воспитания молодёжи Лепельщины.'
+            }
+        ];
+
+                const GALLERY = [
+            { id: 'gal-1', caption: 'Перед отправкой в Афганистан' },
+            { id: 'gal-2', caption: 'С женой Лидией' },
+            { id: 'gal-3', caption: 'С женой Лидией' }
+        ];
+
+        const TELEGRAM = {
+            from: 'ТАШКЕНТ',
+            to: 'БССР Г. МИНСК',
+            date: '1981 Г.',
+            recipient: 'БАЛЦЕВИЧ ЛИДИИ',
+            body: 'ЛЮБИМАЯ ПРИБЫЛ ТАШКЕНТ 23 04 30 М ДОЕХАЛ ХОРОШО СЛУЖИТЬ АФГАНИСТАН 2 ГОДА БЕРЕГИ ЛИДИЯ СЕБЯ КРЕПКО ЛЮБЯЩИЙ ТЕБЯ ВАСЯ ПОЛЕВАЯ ПОЧТА 92123 ПОДРОБНОСТИ ПИСЬМОМ',
+            note: 'Первая весточка'
+        };
+
+                const AWARDS = [
+            {
+                id: 1,
+                title: 'Орден «За служюу Родине»',
+                year: '1982–1983 гг.',
+                reason: 'За мужество и самоотверженность, проявленные при оказании медицинской помощи раненым в боевых частях в районе г. Файзабад.'
+            },
+            {
+                id: 2,
+                title: 'Медаль «Воину-интернационалисту от благодарного афганского народа»',
+                year: '1988 г.',
+                reason: 'Учреждена Указом Президента Республики Афганистан за выполнение интернационального долга и помощь народу Афганистана.'
+            },
+            {
+                id: 3,
+                title: 'Почётная грамота Председателя Президиума Верховного Совета СССР',
+                year: '1988 г.',
+                reason: 'Нагрудный знак и Грамота «Воину-интернационалисту» за образцовое выполнение воинского и врачебного долга в Республике Афганистан.'
+            },
+            {
+                id: 4,
+                title: 'Юбилейные и памятные медали Республики Беларусь',
+                year: '1999–2019 гг.',
+                reason: 'Медали «В память 10-летия, 20-летия, 30-летия вывода советских войск из Афганистана» за активную гражданскую позицию и врачебный труд.'
+            }
+        ];
+
+        // Зачёркнутые дни календаря: 'год-месяц' (месяц 1–12) → список чисел
+        const CALENDAR_CROSSED = {
+            '1982-5': [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21]
+        };
+        // Памятные заметки к датам: 'год-месяц-число' → текст
+        const CALENDAR_NOTES = {
+            '1982-5-15': 'Получил письмо из Лепеля от Лидии'
+        };
+
+        // =====================================================================
+        //  КОД СТРАНИЦЫ
+        // =====================================================================
+        const MONTHS = ['Январь', 'Февраль', 'Март', 'Апрель', 'Май', 'Июнь', 'Июль', 'Август', 'Сентябрь', 'Октябрь', 'Ноябрь', 'Декабрь'];
+        const MONTHS_GEN = ['января', 'февраля', 'марта', 'апреля', 'мая', 'июня', 'июля', 'августа', 'сентября', 'октября', 'ноября', 'декабря'];
+        let selectedDay = 15;
+
+        const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+
+        // Слот под картинку: если файла нет или путь пуст — показывается заглушка.
+        function imageSlot(src, alt, placeholder, imgClass, caption = alt) {
+            const ph = `<div class="w-full h-full flex-col items-center justify-center p-3 text-center text-parchment-300/70 ${src ? 'hidden' : 'flex'}">${placeholder}</div>`;
+            if (!src) return ph;
+            return `<img src="${esc(src)}" alt="${esc(alt)}" class="${imgClass} cursor-zoom-in"
+                        data-caption="${esc(caption)}" onclick="openLightbox(this.src, this.dataset.caption)"
+                        onerror="this.classList.add('hidden');this.nextElementSibling.classList.remove('hidden');this.nextElementSibling.classList.add('flex')">` + ph;
+        }
+
+        function placeholder(icon, title, path) {
+            return `<i data-lucide="${icon}" class="w-8 h-8 mb-1.5 text-ochre-500"></i>
+                    <span class="text-xs font-semibold">${title}</span>
+                    <span class="text-[10px] mt-1 font-mono opacity-70 break-all">${esc(path || '')}</span>`;
+        }
+
+        document.addEventListener('DOMContentLoaded', () => {
+            selectRoutePoint(1);
+            renderPortrait();
+            renderGallery();
+            renderAlbum();
+            renderCalendar();
+            renderCalendarImages();
+            renderTelegram();
+            renderAwards();
+            lucide.createIcons();
+        });
+
+        // ---- Маршрут ----
+        function selectRoutePoint(idx) {
+            const p = ROUTE[idx];
+            document.querySelectorAll('.route-tab-btn').forEach((btn, i) => {
+                btn.className = 'route-tab-btn px-3 py-2 rounded-lg text-xs border transition text-center ' + (i === idx
+                    ? 'font-bold bg-burgundy-700 border-burgundy-500 text-parchment-50 shadow'
+                    : 'font-semibold bg-graphite-900 border-khaki-700 text-parchment-200 hover:border-ochre-500');
+            });
+            document.getElementById('routePointContent').innerHTML = `
+                <span class="inline-block px-3 py-1 rounded bg-burgundy-800/15 border border-burgundy-700/40 text-burgundy-800 font-mono text-xs font-bold mb-3">${esc(p.badge)}</span>
+                <h3 class="font-serif text-2xl sm:text-3xl font-bold text-stone-900 mb-1">${esc(p.title)}</h3>
+                <p class="font-serif italic text-sm sm:text-base text-burgundy-800 mb-4 pb-3 border-b border-stone-400/50">${esc(p.subtitle)}</p>
+                <p class="font-serif text-sm sm:text-base text-stone-800 leading-relaxed mb-5">${esc(p.text)}</p>
+                <div class="p-3.5 rounded-lg bg-parchment-200/80 border-l-4 border-ochre-600 text-xs sm:text-sm text-stone-800 font-serif">
+                    <strong>Краеведческая справка:</strong> ${esc(p.fact)}
+                </div>`;
+        }
+
+
+        // ---- Карусель «Фотографии из солдатского альбома» ----
+        function renderAlbum() {
+            const total = IMAGES.album.length;
+            document.getElementById('albumTrack').innerHTML = IMAGES.album.map((src, i) => `
+                <figure class="album-slide">
+                    <div class="relative aspect-[4/3] rounded-xl bg-graphite-950 border border-khaki-700/80 overflow-hidden shadow-lg">
+                        ${imageSlot(src, 'Солдатский альбом, фото ' + (i + 1) + ' из ' + total, placeholder('image', 'Фото № ' + (i + 1), src), 'w-full h-full object-cover object-top')}
+                        <span class="absolute top-2 left-2 px-2 py-0.5 rounded bg-graphite-950/80 text-[11px] font-mono text-parchment-200">${i + 1} / ${total}</span>
+                    </div>
+                </figure>`).join('');
+            const track = document.getElementById('albumTrack');
+            track.addEventListener('scroll', updateAlbum, { passive: true });
+            // стили Tailwind подключаются с задержкой — пересчитываем счётчик, когда раскладка готова
+            if (window.ResizeObserver) new ResizeObserver(updateAlbum).observe(track);
+            window.addEventListener('resize', updateAlbum);
+            window.addEventListener('load', updateAlbum);
+            setTimeout(updateAlbum, 300);
+            updateAlbum();
+        }
+        function albumStep() {
+            const track = document.getElementById('albumTrack');
+            const first = track.firstElementChild;
+            const w = first ? first.getBoundingClientRect().width + 16 : 0;   // ширина слайда + отступ
+            return { w, visible: w ? Math.max(1, Math.round(track.clientWidth / w)) : 1 };
+        }
+        // Кнопки всегда активны: в конце карусель возвращается к первому фото, в начале — к последнему
+        function albumScroll(dir) {
+            const track = document.getElementById('albumTrack');
+            const { w, visible } = albumStep();
+            const atEnd = track.scrollLeft + track.clientWidth >= track.scrollWidth - 4;
+            const atStart = track.scrollLeft <= 4;
+            if (dir > 0 && atEnd) track.scrollTo({ left: 0, behavior: 'smooth' });
+            else if (dir < 0 && atStart) track.scrollTo({ left: track.scrollWidth, behavior: 'smooth' });
+            else track.scrollBy({ left: dir * w * visible, behavior: 'smooth' });
+        }
+        function updateAlbum() {
+            const track = document.getElementById('albumTrack');
+            const total = IMAGES.album.length;
+            const { w, visible } = albumStep();
+            if (!w) return;
+            const from = Math.max(1, Math.min(total - visible + 1, Math.round(track.scrollLeft / w) + 1));
+            const to = Math.min(total, from + visible - 1);
+            document.getElementById('albumCounter').textContent = `Фото ${from}${to > from ? '–' + to : ''} из ${total}`;
+        }
+
+        // ---- Портрет и галерея ----
+        function renderPortrait() {
+            document.getElementById('portraitSlot').innerHTML = imageSlot(
+                IMAGES.portrait, 'Портрет В. Ф. Герасименка',
+                placeholder('user-square-2', 'Портретное фото', IMAGES.portrait),
+                'w-full h-full object-cover');
+        }
+
+        function renderGallery() {
+            document.getElementById('familyGalleryGrid').innerHTML = GALLERY.map((slot, i) => `
+                <div class="rounded-xl bg-graphite-900 border border-khaki-700/80 p-2.5 shadow">
+                    <div class="relative aspect-[4/3] rounded-lg bg-graphite-950 overflow-hidden mb-2">
+                        ${imageSlot(IMAGES.gallery[i], slot.caption, placeholder('image', 'Фото № ' + (i + 1), IMAGES.gallery[i]), 'w-full h-full object-cover hover:scale-105 transition duration-300')}
+                    </div>
+                    <p class="text-xs sm:text-sm font-serif italic text-parchment-200 text-center leading-snug">${esc(slot.caption)}</p>
+                </div>`).join('');
+        }
+
+        function openLightbox(src, title) {
+            const lb = document.getElementById('photoLightbox');
+            document.getElementById('lightboxImg').src = src;
+            document.getElementById('lightboxTitle').textContent = title || '';
+            lb.classList.remove('hidden');
+            lb.classList.add('flex');
+        }
+        function closeLightbox() {
+            const lb = document.getElementById('photoLightbox');
+            lb.classList.add('hidden');
+            lb.classList.remove('flex');
+        }
+        document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLightbox(); });
+
+        // ---- Календарь ----
+        function renderCalendar() {
+            const year = +document.getElementById('calYearSelect').value;
+            const month = +document.getElementById('calMonthSelect').value; // 0–11
+            const crossed = CALENDAR_CROSSED[`${year}-${month + 1}`] || [];
+            const first = new Date(year, month, 1).getDay();
+            const offset = first === 0 ? 6 : first - 1;
+            const days = new Date(year, month + 1, 0).getDate();
+            if (selectedDay > days) selectedDay = 1;
+
+            let html = '<div class="h-11 sm:h-12"></div>'.repeat(offset);
+            for (let d = 1; d <= days; d++) {
+                const isCrossed = crossed.includes(d);
+                const hasNote = !!CALENDAR_NOTES[`${year}-${month + 1}-${d}`];
+                html += `
+                    <button type="button" onclick="selectDay(${d})"
+                        class="relative h-11 sm:h-12 rounded-md border transition flex items-center justify-center font-hand text-xl sm:text-2xl font-bold select-none ${d === selectedDay ? 'border-2 border-burgundy-700 bg-ochre-500/20 shadow-inner' : 'border-stone-400/80 bg-white/80 hover:bg-parchment-200'}">
+                        <span class="${isCrossed ? 'text-stone-500' : 'text-stone-900'}">${d}</span>
+                        ${isCrossed ? `<svg viewBox="0 0 40 40" class="absolute inset-0 w-full h-full pointer-events-none p-1">
+                            <path d="M 7,8 C 16,17 25,25 33,33" stroke="#181818" stroke-width="3.2" stroke-linecap="round" fill="none"/>
+                            <path d="M 33,7 C 24,16 15,25 7,33" stroke="#181818" stroke-width="3.2" stroke-linecap="round" fill="none"/></svg>` : ''}
+                        ${hasNote ? '<span class="absolute top-1 right-1 w-2 h-2 rounded-full bg-burgundy-700"></span>' : ''}
+                    </button>`;
+            }
+            document.getElementById('calendarDaysGrid').innerHTML = html;
+            document.getElementById('calMonthTitle').textContent = `${MONTHS[month]} ${year} г. • Гарнизон Файзабад`;
+            document.getElementById('crossedCountDisplay').textContent = `${crossed.length} из ${days}`;
+            document.getElementById('selectedDayLabel').textContent =
+                `Выбранная дата: ${selectedDay} ${MONTHS_GEN[month]} ${year} г. ${crossed.includes(selectedDay) ? '(зачёркнуто крестиком)' : '(не зачёркнуто)'}`;
+            document.getElementById('selectedDayNote').textContent = CALENDAR_NOTES[`${year}-${month + 1}-${selectedDay}`] || '';
+        }
+        function selectDay(d) { selectedDay = d; renderCalendar(); }
+
+        function renderCalendarImages() {
+            IMAGES.calendar.forEach((src, i) => {
+                document.getElementById('calendarImg' + i).innerHTML = imageSlot(
+                    src, 'Рукописный календарь В. Ф. Герасименка, фото ' + (i + 1),
+                    placeholder('calendar-heart', 'Фото календаря № ' + (i + 1), src),
+                    'w-full h-full object-contain bg-black');
+            });
+        }
+
+        // ---- Телеграммы ----
+        function renderTelegram() {
+            const tg = TELEGRAM;
+            const set = (id, v) => document.getElementById(id).textContent = v;
+            set('tgStampCity', `${tg.from} • ДРА`);
+            set('tgFromDisplay', tg.from);
+            set('tgToDisplay', tg.to);
+            set('tgDateDisplay', tg.date);
+            set('tgRecipientDisplay', tg.recipient);
+            set('tgTextDisplay', tg.body);
+            set('tgNoteDisplay', tg.note);
+            const src = IMAGES.telegram;
+            document.getElementById('tgScanSlot').innerHTML = imageSlot(
+                src, 'Телеграмма из Файзабада',
+                placeholder('mail-open', 'Фото телеграммы', src),
+                'w-full h-full object-contain bg-black', '');      // '' — без подписи при увеличении
+            lucide.createIcons();
+        }
+
+        // ---- Награды ----
+        function renderAwards() {
+            document.getElementById('awardsGrid').innerHTML = AWARDS.map(a => `
+                <div class="rounded-2xl bg-graphite-800 border border-ochre-600/40 hover:border-ochre-500 p-5 shadow-xl">
+                    <div class="flex items-center justify-between mb-3">
+                        <div class="w-11 h-11 rounded-xl bg-gradient-to-br from-burgundy-800 to-graphite-950 border border-ochre-500/60 flex items-center justify-center text-ochre-500 shadow">
+                            <i data-lucide="award" class="w-6 h-6"></i>
+                        </div>
+                        <span class="font-mono text-xs px-2.5 py-1 rounded bg-graphite-950 text-parchment-300 border border-khaki-700">${esc(a.year)}</span>
+                    </div>
+                    <h3 class="font-serif text-base sm:text-lg font-bold text-parchment-100 leading-snug mb-2">${esc(a.title)}</h3>
+                    <p class="text-xs sm:text-sm text-parchment-200/80 leading-relaxed">${esc(a.reason)}</p>
+                </div>`).join('');
+        }
+
+        // ---- Подсветка текущего раздела в меню ----
+        (function () {
+            const links = [...document.querySelectorAll('#mainNav .nav-link')];
+            const targets = links.map(a => document.querySelector(a.getAttribute('href')));
+            function update() {
+                const y = window.scrollY + 140;
+                let current = -1;
+                targets.forEach((t, i) => { if (t && t.getBoundingClientRect().top + window.scrollY <= y) current = i; });
+                links.forEach((a, i) => a.classList.toggle('is-active', i === current));
+                const active = links[current];
+                if (active) {
+                    const nav = document.getElementById('mainNav');
+                    if (nav.scrollWidth > nav.clientWidth) nav.scrollTo({ left: active.offsetLeft - 16, behavior: 'smooth' });
+                }
+            }
+            window.addEventListener('scroll', update, { passive: true });
+            window.addEventListener('load', update);
+        })();
+    </script>
+</body>
+</html>
